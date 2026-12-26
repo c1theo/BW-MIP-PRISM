@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-MIP-PRISM or its MIPLIB 2017 certificates, please cite this work."
+title: "BW-MIP-PRISM: Clean-Room Native C++20 Objective Feasibility Pump 2.0, Conflict-Guided RINS, and Local Branching on Official ZIB MIPLIB 2017"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai)"
+date-released: 2026-12-26
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-MIP-PRISM"
